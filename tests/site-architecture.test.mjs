@@ -65,19 +65,10 @@ test("the original deal board is preserved byte-for-byte at the card data level"
   assert.equal((html.match(/gtag\(['"]config['"],\s*['"]G-0QTJTGFXY6['"]\)/g) ?? []).length, 1);
 });
 
-test("homepage leads with wellness, features the original three partners, and preserves legacy anchors", async () => {
+test("home is a creator-tech front door and legacy root anchors remain compatible", async () => {
   const html = await read("index.html");
   assert.ok(!html.includes('id="dropGrid"'));
   assert.ok(!html.includes('id="quickPicks"'));
-  assert.match(html, /FIND YOUR/);
-  assert.match(html, /Plant-Based Wellness/);
-  assert.match(html, /Holistic Practices/);
-  assert.match(html, /Medicine &amp; Evidence/);
-  for (const partner of ["Revive Hemp Store", "The Delta Connect", "CannaClear"]) assert.ok(html.includes(partner), partner);
-  assert.match(html, /10% off/);
-  assert.match(html, /15% off/);
-  assert.match(html, /affiliate links/);
-  assert.match(html, /Nothing here diagnoses, treats, cures or prevents disease/);
   for (const id of ["how", "drops", "partner", "disclosure"]) assert.ok(html.includes('id="' + id + '"'), id);
   for (const id of ["what-i-build", "featured-builds", "featured-tools", "truth-files", "featured-deals", "traction", "work-with-me"]) {
     assert.ok(html.includes('id="' + id + '"'), id);
