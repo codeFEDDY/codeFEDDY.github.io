@@ -1,0 +1,61 @@
+{
+  "schema": "codefeddy-site-registry/v1",
+  "workspace": "CODE FEDDY",
+  "updated_at": "2026-12-31",
+  "routes": [
+    {
+      "name": "Home",
+      "path": "/",
+      "category": "home",
+      "status": "implemented"
+    },
+    {
+      "name": "Builds",
+      "path": "/builds/",
+      "category": "projects",
+      "status": "implemented"
+    },
+    {
+      "name": "Tools",
+      "path": "/tools/",
+      "category": "tools",
+      "status": "implemented"
+    },
+    {
+      "name": "FeddyCam",
+      "path": "/tools/feddycam/",
+      "category": "desktop-tool",
+      "status": "release-verification-pending"
+    },
+    {
+      "name": "TikTok Background Editor",
+      "path": "/tools/tiktok-background-editor/",
+      "category": "browser-tool",
+      "status": "available"
+    },
+    {
+      "name": "Deals",
+      "path": "/deals/",
+      "category": "offers",
+      "status": "legacy-board-preserved"
+    },
+    {
+      "name": "Truth Files",
+      "path": "/truth-files/",
+      "category": "editorial",
+      "status": "implemented"
+    },
+    {
+      "name": "Traction",
+      "path": "/traction.html",
+      "category": "analytics",
+      "status": "existing-lovable-dashboard"
+    },
+    {
+      "name": "Work With Me",
+      "path": "/work-with-me/",
+      "category": "contact",
+      "status": "implemented"
+    }
+  ]
+}
