@@ -1,0 +1,48 @@
+{
+  "schema": "codefeddy-navigation/v1",
+  "workspace": "CODE FEDDY",
+  "status": "implemented-awaiting-live-verification",
+  "updated_at": "2026-12-31",
+  "items": [
+    {
+      "label": "Home",
+      "path": "/",
+      "status": "implemented"
+    },
+    {
+      "label": "Builds",
+      "path": "/builds/",
+      "status": "implemented"
+    },
+    {
+      "label": "Tools",
+      "path": "/tools/",
+      "status": "implemented"
+    },
+    {
+      "label": "Deals",
+      "path": "/deals/",
+      "status": "implemented"
+    },
+    {
+      "label": "Truth Files",
+      "path": "/truth-files/",
+      "status": "implemented"
+    },
+    {
+      "label": "Traction",
+      "path": "/traction.html",
+      "status": "implemented"
+    },
+    {
+      "label": "Work With Me",
+      "path": "/work-with-me/",
+      "status": "implemented"
+    }
+  ],
+  "legacy": {
+    "source": "/index.html before migration",
+    "destination": "/deals/",
+    "preserve": "43 pre-rendered deal cards, quick picks, original tracked URLs, coupon behavior, images, disclosures, app.js and styles.css"
+  }
+}
