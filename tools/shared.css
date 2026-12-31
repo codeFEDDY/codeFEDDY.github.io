@@ -633,3 +633,8 @@ select:focus {
     border-radius: 26px;
   }
 }
+
+
+/* Seven-item CODE FEDDY global navigation */
+@media (max-width: 980px) { .site-header { flex-wrap: wrap; border-radius: 22px; } .site-nav { flex: 1 1 100%; order: 3; justify-content: flex-start; flex-wrap: wrap; overflow: visible; } .site-nav a { font-size: .78rem; padding: 7px 10px; } }
+@media (max-width: 640px) { .site-header { align-items: flex-start; flex-direction: column; } .site-nav { display: flex; flex-wrap: wrap; overflow: visible; gap: .15rem; } .site-nav a { white-space: normal; font-size: .74rem; padding: 7px 9px; } }
