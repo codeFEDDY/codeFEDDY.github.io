@@ -1,0 +1,962 @@
+{
+  "schema": "codefeddy-legacy-deals-integrity/v1",
+  "source_main_sha": "20fd943a47f2c5c0c4bcd750163da743342d69a9",
+  "card_count": 43,
+  "quick_pick_count": 3,
+  "cards": [
+    {
+      "title": "Revive Crumble With HTE",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/crumble-with-hte-high-terpene-extract",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/crumble-with-hte-high-terpene-extract"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/crumble-with-hte-high-terpene-extract"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-crumble-hte.webp"
+      ]
+    },
+    {
+      "title": "Revive THCA Diamonds",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/thca-diamonds",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/thca-diamonds"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/thca-diamonds"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-live-resin-diamonds.webp"
+      ]
+    },
+    {
+      "title": "Revive Live Resin Diamonds and Sauce",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/live-resin-diamonds-and-sauce",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/live-resin-diamonds-and-sauce"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/live-resin-diamonds-and-sauce"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-live-resin-diamonds.webp"
+      ]
+    },
+    {
+      "title": "Revive 1 Gram Pre-Rolled Joints",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/1-gram-pre-rolled-joints-3-strains",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/1-gram-pre-rolled-joints-3-strains"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/1-gram-pre-rolled-joints-3-strains"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-prerolls.webp"
+      ]
+    },
+    {
+      "title": "Hawaiian Get Away Cannaisseur Exotics",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hawaiian-get-away-cannaisseur-exotics",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hawaiian-get-away-cannaisseur-exotics"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hawaiian-get-away-cannaisseur-exotics"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-hawaiian.webp"
+      ]
+    },
+    {
+      "title": "Revive Unterped Badder",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/bho-badder-no-added-terps-new",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/bho-badder-no-added-terps-new"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/bho-badder-no-added-terps-new"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-sugar-crumble.webp"
+      ]
+    },
+    {
+      "title": "Revive HTE High Terpene Extract",
+      "links": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hte-high-terpene-extract-organic-cannabis-terpenes",
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hte-high-terpene-extract-organic-cannabis-terpenes"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://revivehemp.store/discount/FEDDY?redirect=/products/hte-high-terpene-extract-organic-cannabis-terpenes"
+      ],
+      "vendors": [
+        "Revive Hemp",
+        "Revive Hemp"
+      ],
+      "images": [
+        "assets/vendor-products/revive-hte.webp"
+      ]
+    },
+    {
+      "title": "0.5G Live Rosin Disposables",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/0-5g-live-rosin-disposables",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/0-5g-live-rosin-disposables"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/0-5g-live-rosin-disposables"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "https://thedeltaconnect.com/cdn/shop/files/IMG-2700.png?v=1771371636&amp;width=416"
+      ]
+    },
+    {
+      "title": "1G Live Resin Disposables",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/1g-live-resin-disposables",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/1g-live-resin-disposables"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/1g-live-resin-disposables"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/tdc-1g-live-resin-disposables.svg"
+      ]
+    },
+    {
+      "title": "THCA Hash",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-hash-1",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-hash-1"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-hash-1"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "https://thedeltaconnect.com/cdn/shop/files/IMG-3149.png?v=1773243209&amp;width=1445"
+      ]
+    },
+    {
+      "title": "THCA Isolate",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-isolate",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-isolate"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/thca-isolate"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "https://thedeltaconnect.com/cdn/shop/files/IMG-3458.png?v=1775226769&amp;width=416"
+      ]
+    },
+    {
+      "title": "Cereal Milk THCA Snowcaps",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/cereal-milk-thca-snowcaps",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/cereal-milk-thca-snowcaps"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/cereal-milk-thca-snowcaps"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/vendor-products/tdc-cereal-milk-snowcaps.webp"
+      ]
+    },
+    {
+      "title": "Snow White THCA Snowcaps",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/snow-white-thca-snowcaps",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/snow-white-thca-snowcaps"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/snow-white-thca-snowcaps"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/vendor-products/tdc-snow-white-snowcaps.webp"
+      ]
+    },
+    {
+      "title": "Orange Juice THCA Snowcaps",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/orange-juice-thca-snowcaps",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/orange-juice-thca-snowcaps"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/orange-juice-thca-snowcaps"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/vendor-products/tdc-orange-juice-snowcaps.webp"
+      ]
+    },
+    {
+      "title": "Money Maker THCA Snowcaps",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/money-maker-thca-snowcaps",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/money-maker-thca-snowcaps"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/money-maker-thca-snowcaps"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/vendor-products/tdc-money-maker-snowcaps.webp"
+      ]
+    },
+    {
+      "title": "Garlic Butter THCA Flower",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/garlic-butter-thca-flower",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/garlic-butter-thca-flower"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/garlic-butter-thca-flower"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/tdc-garlic-butter-flower.svg"
+      ]
+    },
+    {
+      "title": "Power Stroke THCA Flower",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/power-stroke-thca-flower",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/power-stroke-thca-flower"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/power-stroke-thca-flower"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/tdc-power-stroke-flower.svg"
+      ]
+    },
+    {
+      "title": "Modified Bananas THCA Flower Smalls",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/modified-bananas-thca-flower-smalls",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/modified-bananas-thca-flower-smalls"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/modified-bananas-thca-flower-smalls"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "assets/tdc-modified-bananas-smalls.svg"
+      ]
+    },
+    {
+      "title": "Purple Punch THCA Crumble",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/purple-punch-thca-crumble",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/purple-punch-thca-crumble"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/purple-punch-thca-crumble"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "https://thedeltaconnect.com/cdn/shop/files/IMG-3458.png?v=1775226769&amp;width=416"
+      ]
+    },
+    {
+      "title": "SFV OG THCA Shatter",
+      "links": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/sfv-og-thca-shatter",
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/sfv-og-thca-shatter"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://thedeltaconnect.com/discount/FEDDY?redirect=/products/sfv-og-thca-shatter"
+      ],
+      "vendors": [
+        "The Delta Connect",
+        "The Delta Connect"
+      ],
+      "images": [
+        "https://thedeltaconnect.com/cdn/shop/files/IMG-3458.png?v=1775226769&amp;width=416"
+      ]
+    },
+    {
+      "title": "Water Bottle",
+      "links": [
+        "https://cannaclear.com/product/348699/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/348699/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/348699/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-water-bottle.webp"
+      ]
+    },
+    {
+      "title": "CannaClear Lanyard",
+      "links": [
+        "https://cannaclear.com/product/cannaclear-lanyard/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/cannaclear-lanyard/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/cannaclear-lanyard/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-lanyard.webp"
+      ]
+    },
+    {
+      "title": "Glass Syringe 1ML",
+      "links": [
+        "https://cannaclear.com/?s=Glass+Syringe+1ML&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Glass+Syringe+1ML&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Glass+Syringe+1ML&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-glass-syringe.webp"
+      ]
+    },
+    {
+      "title": "Bulk THCa Diamonds",
+      "links": [
+        "https://cannaclear.com/product/bulk-thca-diamonds/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/bulk-thca-diamonds/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/bulk-thca-diamonds/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-bulk-thca-diamonds.webp"
+      ]
+    },
+    {
+      "title": "THCa Diamonds &amp; Sauce",
+      "links": [
+        "https://cannaclear.com/product/thca-diamonds-sauce/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/thca-diamonds-sauce/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/thca-diamonds-sauce/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2023/09/THCa-Diamonds-Bulk-CannaClear.com_-jpg-600x600.webp"
+      ]
+    },
+    {
+      "title": "THCa Isolate",
+      "links": [
+        "https://cannaclear.com/product/thca-isolate/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/thca-isolate/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/thca-isolate/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2023/09/THCa-Diamonds-Bulk-CannaClear.com_-jpg-600x600.webp"
+      ]
+    },
+    {
+      "title": "Amnesia Haze THCa Liquid Diamonds 1G Disposable",
+      "links": [
+        "https://cannaclear.com/product/amnezia-haze-thca-liquid-diamonds-1g-disposable/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/amnezia-haze-thca-liquid-diamonds-1g-disposable/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/amnezia-haze-thca-liquid-diamonds-1g-disposable/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2024/11/Amnezia-Haze-1g-Disposable-2-1-2-jpg-500x500.avif"
+      ]
+    },
+    {
+      "title": "THC-B Distillate",
+      "links": [
+        "https://cannaclear.com/product/thc-b-1-gram/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/product/thc-b-1-gram/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/product/thc-b-1-gram/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2022/07/IMG_1481-500x500.webp"
+      ]
+    },
+    {
+      "title": "Bulk Delta 8 THC Sauce – 50 Strains",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Sauce+50+Strains&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Sauce+50+Strains&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Sauce+50+Strains&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-d8-sauce.webp"
+      ]
+    },
+    {
+      "title": "Delta 8 THC Vape Cart",
+      "links": [
+        "https://cannaclear.com/?s=Delta+8+THC+Vape+Cart&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta+8+THC+Vape+Cart&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta+8+THC+Vape+Cart&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-d8-vape-cart.webp"
+      ]
+    },
+    {
+      "title": "Bulk Delta 8 THC Distillate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+Delta+8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-d8-distillate.webp"
+      ]
+    },
+    {
+      "title": "Delta 8 THC Minis | 5 Grams",
+      "links": [
+        "https://cannaclear.com/?s=Delta+8+THC+Minis+Terp+Infused+Dabs+5+Grams&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta+8+THC+Minis+Terp+Infused+Dabs+5+Grams&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta+8+THC+Minis+Terp+Infused+Dabs+5+Grams&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2021/06/work-162-jpg-webp-500x500.webp"
+      ]
+    },
+    {
+      "title": "Bulk Amber Delta-8 THC Distillate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+Amber+Delta-8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+Amber+Delta-8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+Amber+Delta-8+THC+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/vendor-products/cannaclear-d8-distillate.webp"
+      ]
+    },
+    {
+      "title": "Delta-8 THC Gummies Keylime Pie",
+      "links": [
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2023/07/Sour-Cherry-Delta-8-THC-Gummies-jpg-500x500.webp"
+      ]
+    },
+    {
+      "title": "Delta-8 THC Gummies Blue Razzberry",
+      "links": [
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta-8+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2025/04/Blue-Razzberry-Delta-8-THC-Gummies-Cannaclear-500x500.webp"
+      ]
+    },
+    {
+      "title": "Delta-9 THC Gummies Keylime Pie",
+      "links": [
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Keylime+Pie&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2023/07/Sour-Cherry-Delta-8-THC-Gummies-jpg-500x500.webp"
+      ]
+    },
+    {
+      "title": "Delta-9 THC Gummies Blue Razzberry",
+      "links": [
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Delta-9+THC+Gummies+Blue+Razzberry&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2025/04/Blue-Razzberry-Delta-9-THC-Gummies-Cannaclear.com_-100x100.webp"
+      ]
+    },
+    {
+      "title": "Honey Delta 8 THC Tincture",
+      "links": [
+        "https://cannaclear.com/?s=Honey+Delta+8+THC+Tincture&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Honey+Delta+8+THC+Tincture&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Honey+Delta+8+THC+Tincture&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "https://cannaclear.com/wp-content/uploads/2020/12/cbn-transparent-100x100.webp"
+      ]
+    },
+    {
+      "title": "Bulk H4CBD Distillate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+H4CBD+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+H4CBD+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+H4CBD+Distillate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/cannaclear-bulk-h4cbd.svg"
+      ]
+    },
+    {
+      "title": "Bulk CBN Isolate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+CBN+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+CBN+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+CBN+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/cannaclear-bulk-cbn-isolate.svg"
+      ]
+    },
+    {
+      "title": "Bulk CBD Isolate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+CBD+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+CBD+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+CBD+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/cannaclear-bulk-cbd-isolate.svg"
+      ]
+    },
+    {
+      "title": "Bulk CBG Isolate",
+      "links": [
+        "https://cannaclear.com/?s=Bulk+CBG+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+        "https://cannaclear.com/?s=Bulk+CBG+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "codes": [
+        "FEDDY",
+        "FEDDY",
+        "FEDDY"
+      ],
+      "urls": [
+        "https://cannaclear.com/?s=Bulk+CBG+Isolate&amp;post_type=product&amp;coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY"
+      ],
+      "vendors": [
+        "CannaClear",
+        "CannaClear"
+      ],
+      "images": [
+        "assets/cannaclear-bulk-cbg-isolate.svg"
+      ]
+    },
+    {
+      "title": "",
+      "links": [
+        "#"
+      ],
+      "codes": [],
+      "urls": [],
+      "vendors": [],
+      "images": []
+    }
+  ],
+  "quick_picks": [
+    {
+      "href": "https://revivehemp.store/discount/FEDDY?redirect=/collections/all",
+      "code": "FEDDY",
+      "vendor": "Revive Hemp",
+      "image": "assets/vendor-logos/revivehemp-store-logo.png"
+    },
+    {
+      "href": "https://thedeltaconnect.com/discount/FEDDY?redirect=/collections/all",
+      "code": "FEDDY",
+      "vendor": "The Delta Connect",
+      "image": "assets/vendor-logos/delta-connect-logo-card.png"
+    },
+    {
+      "href": "https://cannaclear.com/?coupon_code=FEDDY&amp;utm_source=codefeddy&amp;utm_medium=affiliate&amp;utm_campaign=feddy&amp;coupon=FEDDY&amp;code=FEDDY",
+      "code": "FEDDY",
+      "vendor": "CannaClear",
+      "image": "assets/vendor-logos/cannaclear-logo-card.png"
+    }
+  ]
+}
