@@ -273,3 +273,8 @@ Top three:
 
 
 V39 update: upgraded placeholder product cards with more realistic brand-styled mockups and large faint brand-logo backgrounds.
+
+
+## 2026-12-31 creator-tech site architecture
+
+The canonical navigation is Home / Builds / Tools / Deals / Truth Files / Traction / Work With Me. The original deal board is preserved at `/deals/`; the homepage is the creator-tech front door. See `docs/SITE-MIGRATION-2026-12-31.md` and `data/navigation.json` for route state. FeddyCam remains a Windows desktop release in verification; its download stays disabled until the executable passes its release gates.
