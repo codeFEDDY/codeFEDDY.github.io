@@ -56,3 +56,6 @@
 .editor-local-nav a,.traction-source-link{display:inline-flex;align-items:center;padding:.55rem .85rem;border:1px solid var(--line);border-radius:999px;color:var(--muted);background:rgba(0,0,0,.22);font-size:.82rem;font-weight:850;text-decoration:none}
 .editor-local-nav a:hover,.traction-source-link:hover{color:var(--ink);border-color:var(--gold)}
 @media(max-width:980px){.site-header>.button{margin-left:auto}}
+
+.traction-footer{display:flex;justify-content:space-between;gap:1rem;width:calc(100% - 28px);margin:0 auto;padding:12px 4px 20px;color:var(--muted);font-size:.82rem}
+.traction-footer a{color:var(--muted);text-decoration:none}.traction-footer a:hover{color:var(--gold)}
