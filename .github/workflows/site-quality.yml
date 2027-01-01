@@ -19,5 +19,7 @@ jobs:
           node-version: 22
       - name: Run site regression tests
         run: npm test
+      - name: Run focused site architecture checks
+        run: npm run check:site
       - name: Verify browser editor release checks
         run: npm run check:editor
