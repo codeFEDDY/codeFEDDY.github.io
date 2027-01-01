@@ -6,13 +6,14 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..");
 const read = (path) => readFile(resolve(root, path), "utf8");
 const exists = async (path) => (await stat(resolve(root, path))).isFile();
-const expectedNav = ["Home", "Builds", "Tools", "Deals", "Truth Files", "Traction", "Work With Me"];
-const expectedRoutes = ["/", "/builds/", "/tools/", "/deals/", "/truth-files/", "/traction.html", "/work-with-me/"];
+const expectedNav = ["GAME", "UNIVERSE", "CHARACTERS", "MEDIA", "UPDATES", "SECRET LIBRARY", "COMMUNITY"];
+const expectedRoutes = ["/", "/universe/", "/characters/", "/media/", "/updates/", "/library/", "/community/"];
 
 function primaryNav(html) {
   const nav = html.match(/<nav\b(?=[^>]*aria-label="Primary")[^>]*>([\s\S]*?)<\/nav>/i);
   assert.ok(nav, "primary navigation exists");
-  return [...nav[1].matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)].map((m) => m[1].replace(/<[^>]*>/g, "").trim());
+  const topLevel = nav[1].replace(/<details class="cf-more">[\s\S]*?<\/details>/i, "");
+  return [...topLevel.matchAll(/<a\b[^>]*>([\s\S]*?)<\/a>/g)].map((m) => m[1].replace(/<[^>]*>/g, "").trim());
 }
 function attr(tag, name) {
   return tag.match(new RegExp("\\b" + name + '="([^"]*)"'))?.[1] ?? null;
@@ -38,20 +39,22 @@ function quickData(html) {
   });
 }
 
-test("all public pages use the exact seven-item global navigation", async () => {
-  const pages = ["index.html", "deals/index.html", "builds/index.html", "tools/index.html",
-    "tools/tiktok-background-editor/index.html", "tools/feddycam/index.html",
+test("all public pages use the seven-item game-first primary navigation", async () => {
+  const pages = ["index.html", "game/index.html", "universe/index.html", "characters/index.html", "media/index.html",
+    "updates/index.html", "library/index.html", "community/index.html", "lipbalm/index.html", "deals/index.html",
+    "builds/index.html", "tools/index.html", "tools/tiktok-background-editor/index.html", "tools/feddycam/index.html",
     "truth-files/index.html", "traction.html", "work-with-me/index.html", "404.html"];
-  for (const path of pages) {
-    const html = await read(path);
-    assert.deepEqual(primaryNav(html), expectedNav, path);
-  }
+  for (const path of pages) assert.deepEqual(primaryNav(await read(path)), expectedNav, path);
   const data = JSON.parse(await read("data/navigation.json"));
-  assert.deepEqual(data.items.map((item) => item.label), expectedNav);
+  assert.deepEqual(data.items.map((item) => item.label.toUpperCase()), expectedNav);
   assert.deepEqual(data.items.map((item) => item.path), expectedRoutes);
+  assert.equal(data.more.find((item) => item.path === "/lipbalm/").status, "implemented");
+  const sitemap = await read("sitemap.xml");
+  for (const path of [...expectedRoutes, "/game/", "/lipbalm/", "/deals/", "/builds/", "/tools/", "/truth-files/"]) assert.ok(sitemap.includes("https://codefeddy.com" + path), path);
+  assert.match(await read("robots.txt"), /Sitemap: https:\/\/codefeddy.com\/sitemap.xml/);
 });
 
-test("the original deal board is preserved byte-for-byte at the card data level", async () => {
+test("the original deal board is preserved at the card data level", async () => {
   const html = await read("deals/index.html");
   const manifest = JSON.parse(await read("data/legacy-deals-integrity.json"));
   assert.equal(cards(html).length, manifest.card_count);
@@ -65,20 +68,26 @@ test("the original deal board is preserved byte-for-byte at the card data level"
   assert.equal((html.match(/gtag\(['"]config['"],\s*['"]G-0QTJTGFXY6['"]\)/g) ?? []).length, 1);
 });
 
-test("home is a creator-tech front door and legacy root anchors remain compatible", async () => {
+test("homepage leads with CODE FEDDY game and keeps existing verticals accessible", async () => {
   const html = await read("index.html");
-  assert.ok(!html.includes('id="dropGrid"'));
-  assert.ok(!html.includes('id="quickPicks"'));
-  for (const id of ["how", "drops", "partner", "disclosure"]) assert.ok(html.includes('id="' + id + '"'), id);
-  for (const id of ["what-i-build", "featured-builds", "featured-tools", "truth-files", "featured-deals", "traction", "work-with-me"]) {
-    assert.ok(html.includes('id="' + id + '"'), id);
-  }
+  assert.match(html, /CODE: FEDDY/);
+  assert.match(html, /Adam/);
+  assert.match(html, /Toast/);
+  assert.match(html, /ROBLOX-FIRST/);
+  assert.ok((await read("game/index.html")).includes("Lay’s potato-chip stash"));
+  for (const path of ["/game/", "/universe/", "/characters/", "/media/", "/updates/", "/library/", "/community/",
+    "/lipbalm/", "/deals/", "/builds/", "/tools/", "/truth-files/"]) assert.ok(html.includes('href="' + path + '"'), path);
+  assert.ok(!html.includes("MAKE IT<br><span>WORK BETTER.</span>"));
+  assert.ok(!/\b(hemp|cannabis|marijuana|420)\b/i.test(html), "drug/commercial branding stays off the game homepage");
+  assert.ok(html.includes("G-0QTJTGFXY6"), "GA4 retained");
 });
 
-test("routes, FeddyCam release gate and page-specific navigation are present", async () => {
-  for (const path of ["index.html", "builds/index.html", "tools/index.html", "deals/index.html",
-    "truth-files/index.html", "traction.html", "work-with-me/index.html", "tools/feddycam/index.html",
-    "tools/tiktok-background-editor/index.html"]) assert.ok(await exists(path), path);
+test("all routes, FeddyCam release gate and page-specific tools remain present", async () => {
+  const routes = ["index.html", "game/index.html", "universe/index.html", "characters/index.html", "media/index.html",
+    "updates/index.html", "library/index.html", "community/index.html", "lipbalm/index.html", "builds/index.html",
+    "tools/index.html", "deals/index.html", "truth-files/index.html", "traction.html", "work-with-me/index.html",
+    "tools/feddycam/index.html", "tools/tiktok-background-editor/index.html"];
+  for (const path of routes) assert.ok(await exists(path), path);
   const feddy = await read("tools/feddycam/index.html");
   assert.match(feddy, /disabled aria-disabled="true"/);
   const tools = await read("tools/index.html");
@@ -91,9 +100,20 @@ test("routes, FeddyCam release gate and page-specific navigation are present", a
   assert.match(notFound, /name="robots" content="noindex"/);
 });
 
-test("shared creator navigation includes responsive and reduced-motion rules", async () => {
-  const css = await read("creator-platform.css");
-  assert.match(css, /@media\s*\(max-width:\s*760px\)/);
-  assert.match(css, /prefers-reduced-motion:\s*reduce/);
-  assert.equal((css.match(/{/g) ?? []).length, (css.match(/}/g) ?? []).length);
+test("shared game navigation is responsive and respects reduced motion", async () => {
+  const gameCss = await read("game-site.css");
+  assert.match(gameCss, /@media\(max-width:900px\)/);
+  assert.match(gameCss, /@media\(max-width:600px\)/);
+  assert.match(gameCss, /prefers-reduced-motion:\s*reduce/);
+  assert.equal((gameCss.match(/{/g) ?? []).length, (gameCss.match(/}/g) ?? []).length);
+});
+
+test("Secret Library pins research leads without inventing corroboration", async () => {
+  const html = await read("library/index.html");
+  const index = JSON.parse(await read("data/library-index.json"));
+  assert.match(html, /Donald Marshall — source documents/);
+  assert.match(html, /Army of Light — where the phrase appears/);
+  assert.match(html, /do not independently establish the alleged events/);
+  assert.ok(index.pinned.find((x) => x.id === "donald-marshall-disclosure-documents").url.startsWith("https://"));
+  assert.equal(index.pinned.find((x) => x.id === "army-of-light-passage").status, "passage-located-claim-unverified");
 });

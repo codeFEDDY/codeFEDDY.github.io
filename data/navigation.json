@@ -1,42 +1,42 @@
 {
   "schema": "codefeddy-navigation/v1",
   "workspace": "CODE FEDDY",
-  "status": "implemented-awaiting-live-verification",
+  "status": "game-first-architecture-implemented-awaiting-qa",
   "updated_at": "2026-12-31",
   "items": [
     {
-      "label": "Home",
+      "label": "Game",
       "path": "/",
       "status": "implemented"
     },
     {
-      "label": "Builds",
-      "path": "/builds/",
+      "label": "Universe",
+      "path": "/universe/",
       "status": "implemented"
     },
     {
-      "label": "Tools",
-      "path": "/tools/",
+      "label": "Characters",
+      "path": "/characters/",
       "status": "implemented"
     },
     {
-      "label": "Deals",
-      "path": "/deals/",
+      "label": "Media",
+      "path": "/media/",
       "status": "implemented"
     },
     {
-      "label": "Truth Files",
-      "path": "/truth-files/",
+      "label": "Updates",
+      "path": "/updates/",
       "status": "implemented"
     },
     {
-      "label": "Traction",
-      "path": "/traction.html",
+      "label": "Secret Library",
+      "path": "/library/",
       "status": "implemented"
     },
     {
-      "label": "Work With Me",
-      "path": "/work-with-me/",
+      "label": "Community",
+      "path": "/community/",
       "status": "implemented"
     }
   ],
@@ -44,5 +44,42 @@
     "source": "/index.html before migration",
     "destination": "/deals/",
     "preserve": "43 pre-rendered deal cards, quick picks, original tracked URLs, coupon behavior, images, disclosures, app.js and styles.css"
-  }
+  },
+  "more": [
+    {
+      "label": "Lip Balm",
+      "path": "/lipbalm/",
+      "status": "implemented"
+    },
+    {
+      "label": "Deals",
+      "path": "/deals/",
+      "status": "preserved"
+    },
+    {
+      "label": "Builds",
+      "path": "/builds/",
+      "status": "preserved"
+    },
+    {
+      "label": "Tools",
+      "path": "/tools/",
+      "status": "preserved"
+    },
+    {
+      "label": "Truth Files",
+      "path": "/truth-files/",
+      "status": "preserved"
+    },
+    {
+      "label": "Traction",
+      "path": "/traction.html",
+      "status": "preserved"
+    },
+    {
+      "label": "Work With Me",
+      "path": "/work-with-me/",
+      "status": "preserved"
+    }
+  ]
 }

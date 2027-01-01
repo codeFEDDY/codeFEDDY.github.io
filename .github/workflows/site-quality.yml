@@ -1,0 +1,25 @@
+name: CODE FEDDY Site Quality
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site-quality:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Run site regression tests
+        run: npm test
+      - name: Run focused site architecture checks
+        run: npm run check:site
+      - name: Verify browser editor release checks
+        run: npm run check:editor

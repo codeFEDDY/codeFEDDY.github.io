@@ -4,9 +4,9 @@
   "updated_at": "2026-12-31",
   "routes": [
     {
-      "name": "Home",
+      "name": "Game Home",
       "path": "/",
-      "category": "home",
+      "category": "game",
       "status": "implemented"
     },
     {
@@ -56,6 +56,60 @@
       "path": "/work-with-me/",
       "category": "contact",
       "status": "implemented"
+    },
+    {
+      "name": "Game",
+      "path": "/game/",
+      "category": "game",
+      "status": "implemented"
+    },
+    {
+      "name": "Universe",
+      "path": "/universe/",
+      "category": "story",
+      "status": "implemented"
+    },
+    {
+      "name": "Characters",
+      "path": "/characters/",
+      "category": "characters",
+      "status": "implemented"
+    },
+    {
+      "name": "Media",
+      "path": "/media/",
+      "category": "media",
+      "status": "implemented"
+    },
+    {
+      "name": "Updates",
+      "path": "/updates/",
+      "category": "updates",
+      "status": "implemented"
+    },
+    {
+      "name": "Secret Library",
+      "path": "/library/",
+      "category": "research-library",
+      "status": "seeded-with-primary-source-links-and-evidence-labels"
+    },
+    {
+      "name": "Community",
+      "path": "/community/",
+      "category": "community",
+      "status": "links-pending"
+    },
+    {
+      "name": "Lip Balm",
+      "path": "/lipbalm/",
+      "category": "commerce",
+      "status": "implemented"
     }
-  ]
+  ],
+  "primary_experience": "/",
+  "primary_product": "CODE: FEDDY",
+  "navigation": {
+    "primary": "Game / Universe / Characters / Media / Updates / Secret Library / Community",
+    "secondary": "More menu: Lip Balm / Deals / Builds / Tools / Truth Files / Traction / Work With Me"
+  }
 }
