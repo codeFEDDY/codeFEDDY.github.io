@@ -1,0 +1,55 @@
+{
+  "schema": "codefeddy-secret-library/v1",
+  "workspace": "CODE FEDDY",
+  "updated_at": "2026-12-31",
+  "evidence_classes": {
+    "A": "Established: independent observation, repeatable measurement or documented physical process.",
+    "B": "Historical record: primary text or authenticated record; establishes what was recorded, not every interpretation.",
+    "C": "Model: structured explanation with explicit assumptions and falsifiable expectations.",
+    "D": "Testimony: a person's account or allegation; preserve provenance and seek independent corroboration.",
+    "E": "Speculation: interpretation without independent validation; do not present as fact."
+  },
+  "pinned": [
+    {
+      "id": "donald-marshall-volume-2-faq",
+      "title": "Donald Marshall — Volume 2 FAQ",
+      "topic": "Donald Marshall",
+      "source_type": "claimant-authored FAQ",
+      "evidence_class": "D",
+      "status": "source-url-needed",
+      "url": null,
+      "summary": "Primary record that the claimant made allegations about REM-linked consciousness transfer and cloned bodies. It is not independent corroboration that the alleged events occurred.",
+      "archive_reference": "FR33 / The Ant Farm Question, 30 December 2026, section 12 and reference register item 15."
+    },
+    {
+      "id": "army-of-light-research-lead",
+      "title": "Army of Light — source recovery",
+      "topic": "Donald Marshall / Army of Light",
+      "source_type": "research lead",
+      "evidence_class": null,
+      "status": "provenance-needed",
+      "url": null,
+      "summary": "Pinned lead only. The currently indexed materials do not identify the exact primary document, authenticated organization record or verified connection. Do not imply affiliation or factual allegations until the source chain is established."
+    },
+    {
+      "id": "fr33-ant-farm-question",
+      "title": "FR33 — The Ant Farm Question",
+      "topic": "Consciousness / civilization / Donald Marshall",
+      "source_type": "private research dossier",
+      "evidence_class": "C",
+      "status": "internal-archive-reference",
+      "url": null,
+      "summary": "Comparative research dossier with a dedicated Donald Marshall section, evidence discipline, competing explanations and a reference register. Explicitly framed as comparative inquiry, not a declaration of fact."
+    },
+    {
+      "id": "reincarnation-trap-theory-library",
+      "title": "Reincarnation Trap Theory Library",
+      "topic": "Reported experiences / belief systems",
+      "source_type": "private research note",
+      "evidence_class": "E",
+      "status": "internal-archive-reference",
+      "url": null,
+      "summary": "Interpretive map of claims, motifs, contradictions and cross-theory links. It does not establish the underlying supernatural or conspiracy claims as facts."
+    }
+  ]
+}
