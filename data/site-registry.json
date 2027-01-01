@@ -4,9 +4,9 @@
   "updated_at": "2026-12-31",
   "routes": [
     {
-      "name": "Home",
+      "name": "Game Home",
       "path": "/",
-      "category": "home",
+      "category": "game",
       "status": "implemented"
     },
     {
