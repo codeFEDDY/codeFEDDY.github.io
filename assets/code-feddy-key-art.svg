@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" role="img" aria-labelledby="title desc">
+<title id="title">CODE: FEDDY — Adam and Toast face the lizard signal</title><desc id="desc">Original retro arcade illustration with a neon city, Adam, a black cat, a hidden lizard silhouette and green code.</desc>
+<defs>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#180b36"/><stop offset=".52" stop-color="#4a145a"/><stop offset="1" stop-color="#101827"/></linearGradient>
+ <linearGradient id="sun" x2="0" y2="1"><stop stop-color="#ffb23e"/><stop offset="1" stop-color="#ff3d79"/></linearGradient>
+ <linearGradient id="coat" x2="1" y2="1"><stop stop-color="#35445b"/><stop offset="1" stop-color="#101725"/></linearGradient>
+ <linearGradient id="green" x2="1" y2="1"><stop stop-color="#d5ff4f"/><stop offset="1" stop-color="#4bdc72"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="7" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="scan" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 5.5H4" stroke="#fff" stroke-opacity=".08"/></pattern>
+</defs>
+<rect width="1200" height="820" rx="28" fill="#080910"/>
+<rect x="16" y="16" width="1168" height="788" rx="24" fill="url(#sky)" stroke="#ff4c9a" stroke-width="5"/>
+<circle cx="830" cy="270" r="158" fill="url(#sun)" opacity=".9"/>
+<path d="M16 430 Q280 355 500 430 T1184 405V804H16Z" fill="#161a34"/>
+<!-- skyline -->
+<g fill="#0a1020" stroke="#35d7dd" stroke-width="3">
+<path d="M20 410V230H110V410M120 410V300H190V410M205 410V185H300V410M315 410V255H390V410M405 410V210H500V410M515 410V280H590V410M605 410V170H700V410M715 410V245H790V410M805 410V290H890V410M905 410V205H1000V410M1015 410V260H1090V410M1105 410V215H1180V410"/>
+</g>
+<g fill="#ffcc53" opacity=".85">
+<path d="M42 260h14v18H42zm32 0h14v18H74zm70 65h14v18h-14zm35 0h14v18h-14zm68-110h14v18h-14zm35 0h14v18h-14zm65 65h14v18h-14zm38 0h14v18h-14zm80-38h14v18h-14zm38 0h14v18h-14zm90 70h14v18h-14zm38 0h14v18h-14zm80-100h14v18h-14zm38 0h14v18h-14zm75 85h14v18h-14zm40 0h14v18h-14zm80-80h14v18h-14zm38 0h14v18h-14zm70 65h14v18h-14z"/>
+</g>
+<!-- neon sign -->
+<g filter="url(#glow)"><path d="M68 72H470V160H68Z" fill="#101323" stroke="#d4ff4a" stroke-width="5"/><text x="92" y="133" font-family="Arial Black,sans-serif" font-size="52" fill="#d4ff4a" letter-spacing="2">CODE: FEDDY</text></g>
+<!-- green code columns -->
+<g fill="#b8ff55" font-family="monospace" font-size="23" opacity=".76">
+<text x="1020" y="110">0101</text><text x="1030" y="142">FEDDY</text><text x="1010" y="174">1010</text><text x="1110" y="210">LZRD</text><text x="1060" y="242">0011</text>
+</g>
+<!-- Adam shadow/body -->
+<path d="M310 780Q330 610 380 520Q430 450 540 438Q660 425 738 500Q805 575 835 780Z" fill="url(#coat)" stroke="#0a0b12" stroke-width="16"/>
+<path d="M420 530Q480 470 560 470Q650 468 715 535L670 780H400Z" fill="#1c2637"/>
+<!-- neck and face -->
+<path d="M480 390L470 500Q550 555 630 493L610 390Z" fill="#c97e58"/>
+<path d="M420 190Q445 105 555 112Q680 115 700 245L670 390Q635 475 545 475Q445 465 410 365Z" fill="#d9946a" stroke="#201018" stroke-width="12"/>
+<!-- hair -->
+<path d="M398 265Q360 145 445 82Q535 30 650 88Q735 138 705 275L675 255Q660 178 610 165Q555 207 480 177Q452 230 420 295Z" fill="#17131b" stroke="#090910" stroke-width="14"/>
+<path d="M414 270Q390 170 475 112M470 152Q550 90 638 132M646 135Q700 178 690 255" fill="none" stroke="#64433c" stroke-width="10"/>
+<!-- glasses -->
+<g fill="none" stroke="#17121c" stroke-width="13"><rect x="430" y="275" width="105" height="70" rx="22"/><rect x="555" y="275" width="105" height="70" rx="22"/><path d="M535 305H555M430 302L405 288M660 302L685 288"/></g>
+<g fill="#e8c16b" filter="url(#glow)"><ellipse cx="485" cy="309" rx="13" ry="17"/><ellipse cx="608" cy="309" rx="13" ry="17"/></g>
+<g fill="#14121a"><circle cx="485" cy="310" r="6"/><circle cx="608" cy="310" r="6"/></g>
+<path d="M515 382Q560 410 600 378" fill="none" stroke="#6f2937" stroke-width="9" stroke-linecap="round"/>
+<!-- energy forearm -->
+<path d="M700 560Q800 525 875 580L910 640Q835 690 750 635Z" fill="#27364c" stroke="#0a0c13" stroke-width="12"/>
+<path d="M880 570Q930 530 978 560" fill="none" stroke="#b9ff4a" stroke-width="12" stroke-linecap="round" filter="url(#glow)"/>
+<!-- Toast -->
+<g transform="translate(145 570)">
+<path d="M28 160Q10 80 58 45Q90 20 132 44Q182 74 166 150Q145 205 70 200Z" fill="#08090f" stroke="#b9ff4a" stroke-width="7"/>
+<path d="M48 55L35 0L85 34M115 34L155 0L150 62" fill="#090a10" stroke="#b9ff4a" stroke-width="7" stroke-linejoin="round"/>
+<path d="M48 96Q80 70 108 96Q136 70 154 96" fill="none" stroke="#e9f5dc" stroke-width="7"/>
+<path d="M66 112L85 110M122 110L141 112" stroke="#ffd25a" stroke-width="10" filter="url(#glow)"/>
+<path d="M92 130L105 139L118 130" fill="none" stroke="#ff79b6" stroke-width="5"/>
+<path d="M30 160Q-15 185 5 225" fill="none" stroke="#090a10" stroke-width="14" stroke-linecap="round"/>
+</g>
+<!-- lizard shadow -->
+<g transform="translate(880 365)" opacity=".78">
+<path d="M0 150Q55 30 170 60Q230 76 265 145L220 185L190 150L160 220L125 170L90 220L65 165L30 200Z" fill="#07100e" stroke="#7eff50" stroke-width="7"/>
+<path d="M110 94L135 82L160 96" fill="none" stroke="#ff4f8e" stroke-width="8" filter="url(#glow)"/>
+<circle cx="143" cy="108" r="8" fill="#ffcf4a"/>
+</g>
+<!-- floor -->
+<path d="M16 690L1184 690V804H16Z" fill="#0b1020" stroke="#b9ff4a" stroke-width="4"/>
+<path d="M16 690L1184 690M180 804L520 690M1020 804L680 690M400 804L590 690M800 804L610 690" stroke="#273a57" stroke-width="3"/>
+<rect x="16" y="16" width="1168" height="788" rx="24" fill="url(#scan)" pointer-events="none"/>
+</svg>
