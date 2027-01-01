@@ -111,7 +111,7 @@ test("shared game navigation is responsive and respects reduced motion", async (
 test("Secret Library pins research leads without inventing corroboration", async () => {
   const html = await read("library/index.html");
   const index = JSON.parse(await read("data/library-index.json"));
-  assert.match(html, /Donald Marshall — Volume 2 FAQ/);
+  assert.match(html, /Donald Marshall — source documents/);
   assert.match(html, /Army of Light — where the phrase appears/);
   assert.match(html, /do not independently establish the alleged events/);
   assert.ok(index.pinned.find((x) => x.id === "donald-marshall-disclosure-documents").url.startsWith("https://"));
