@@ -11,25 +11,34 @@
   },
   "pinned": [
     {
-      "id": "donald-marshall-volume-2-faq",
-      "title": "Donald Marshall — Volume 2 FAQ",
-      "topic": "Donald Marshall",
-      "source_type": "claimant-authored FAQ",
+      "id": "donald-marshall-disclosure-documents",
+      "title": "Donald Marshall — claimant-authored disclosure documents",
+      "topic": "Donald Marshall / REM-cloning allegations",
+      "source_type": "claimant-authored documents",
       "evidence_class": "D",
-      "status": "source-url-needed",
-      "url": null,
-      "summary": "Primary record that the claimant made allegations about REM-linked consciousness transfer and cloned bodies. It is not independent corroboration that the alleged events occurred.",
-      "archive_reference": "FR33 / The Ant Farm Question, 30 December 2026, section 12 and reference register item 15."
+      "status": "public-source-copies-located",
+      "url": "https://www.auricmedia.net/wp-content/uploads/2015/11/Donald-Marshall.-Summary-Disclosure.-Empowerment-by-Virtue-of-Golden-Truth.-Human-Cloning.-Specifically-REM-Driven-Human-Cloning.pdf",
+      "additional_sources": [
+        {
+          "title": "The Vril: History and Origins — Full Disclosure, Part 2 (2024)",
+          "url": "https://robscholtemuseum.nl/wp-content/uploads/2023/04/Donald-Marshall-The-Vril.-History-and-Origins-Full-Disclosure2.pdf",
+          "page": 73,
+          "host": "robscholtemuseum.nl"
+        }
+      ],
+      "summary": "Primary records of what the author alleges about REM-linked consciousness transfer, cloning and Vril. These documents establish that the author made the claims; they are not independent corroboration that the alleged events occurred.",
+      "archive_reference": "FR33 / The Ant Farm Question, 30 December 2026, section 12 and reference register item 15. The exact Volume 2 FAQ URL remains to be recovered."
     },
     {
-      "id": "army-of-light-research-lead",
-      "title": "Army of Light — source recovery",
+      "id": "army-of-light-passage",
+      "title": "Army of Light — source passage",
       "topic": "Donald Marshall / Army of Light",
-      "source_type": "research lead",
-      "evidence_class": null,
-      "status": "provenance-needed",
-      "url": null,
-      "summary": "Pinned lead only. The currently indexed materials do not identify the exact primary document, authenticated organization record or verified connection. Do not imply affiliation or factual allegations until the source chain is established."
+      "source_type": "phrase in claimant-authored disclosure",
+      "evidence_class": "D",
+      "status": "passage-located-claim-unverified",
+      "url": "https://robscholtemuseum.nl/wp-content/uploads/2023/04/Donald-Marshall-The-Vril.-History-and-Origins-Full-Disclosure2.pdf#page=73",
+      "summary": "The phrase appears in a 2024 claimant-authored disclosure as a label for people the author says assist his disclosure. This is evidence of the author's use of the phrase, not proof of an independently existing organization, prophecy or related allegations.",
+      "provenance": "Third-party-hosted copy of a document attributed to Donald Marshall; page 73 of the PDF as labeled in the document."
     },
     {
       "id": "fr33-ant-farm-question",
@@ -51,5 +60,6 @@
       "url": null,
       "summary": "Interpretive map of claims, motifs, contradictions and cross-theory links. It does not establish the underlying supernatural or conspiracy claims as facts."
     }
-  ]
+  ],
+  "source_method": "Preserve the source's own claim and provenance. A claimant-authored document is primary evidence that the author made the claim, not independent corroboration. Do not infer a real-world organization or affiliation from the phrase alone."
 }
