@@ -104,6 +104,7 @@ test("shared game navigation is responsive and respects reduced motion", async (
   const gameCss = await read("game-site.css");
   assert.match(gameCss, /@media\(max-width:900px\)/);
   assert.match(gameCss, /@media\(max-width:600px\)/);
+  assert.match(gameCss, /\.cf-cabinet-drawer/);
   assert.match(gameCss, /prefers-reduced-motion:\s*reduce/);
   assert.equal((gameCss.match(/{/g) ?? []).length, (gameCss.match(/}/g) ?? []).length);
 });
@@ -114,6 +115,9 @@ test("Secret Library pins research leads without inventing corroboration", async
   assert.match(html, /Donald Marshall — source documents/);
   assert.match(html, /Army of Light — where the phrase appears/);
   assert.match(html, /do not independently establish the alleged events/);
+  assert.ok(html.includes('id="library-search"'));
+  assert.ok(html.includes('id="library-class"'));
+  assert.ok((await read("library/library.js")).includes('addEventListener("input"'));
   assert.ok(index.pinned.find((x) => x.id === "donald-marshall-disclosure-documents").url.startsWith("https://"));
   assert.equal(index.pinned.find((x) => x.id === "army-of-light-passage").status, "passage-located-claim-unverified");
 });
