@@ -6,8 +6,8 @@ import { resolve } from "node:path";
 const root = resolve(import.meta.dirname, "..");
 const read = (path) => readFile(resolve(root, path), "utf8");
 const exists = async (path) => (await stat(resolve(root, path))).isFile();
-const expectedNav = ["Home", "Builds", "Tools", "Deals", "Truth Files", "Traction", "Work With Me"];
-const expectedRoutes = ["/", "/builds/", "/tools/", "/deals/", "/truth-files/", "/traction.html", "/work-with-me/"];
+const expectedNav = ["GAME", "UNIVERSE", "CHARACTERS", "MEDIA", "UPDATES", "SECRET LIBRARY", "COMMUNITY"];
+const expectedRoutes = ["/", "/universe/", "/characters/", "/media/", "/updates/", "/library/", "/community/"];
 
 function primaryNav(html) {
   const nav = html.match(/<nav\b(?=[^>]*aria-label="Primary")[^>]*>([\s\S]*?)<\/nav>/i);
@@ -39,7 +39,7 @@ function quickData(html) {
 }
 
 test("all public pages use the exact seven-item global navigation", async () => {
-  const pages = ["index.html", "deals/index.html", "builds/index.html", "tools/index.html",
+  const pages = ["index.html", "game/index.html", "universe/index.html", "characters/index.html", "media/index.html", "updates/index.html", "library/index.html", "community/index.html", "lipbalm/index.html", "deals/index.html", "builds/index.html", "tools/index.html",
     "tools/tiktok-background-editor/index.html", "tools/feddycam/index.html",
     "truth-files/index.html", "traction.html", "work-with-me/index.html", "404.html"];
   for (const path of pages) {
@@ -65,18 +65,21 @@ test("the original deal board is preserved byte-for-byte at the card data level"
   assert.equal((html.match(/gtag\(['"]config['"],\s*['"]G-0QTJTGFXY6['"]\)/g) ?? []).length, 1);
 });
 
-test("home is a creator-tech front door and legacy root anchors remain compatible", async () => {
+test("homepage leads with CODE FEDDY game and keeps existing verticals accessible", async () => {
   const html = await read("index.html");
-  assert.ok(!html.includes('id="dropGrid"'));
-  assert.ok(!html.includes('id="quickPicks"'));
-  for (const id of ["how", "drops", "partner", "disclosure"]) assert.ok(html.includes('id="' + id + '"'), id);
-  for (const id of ["what-i-build", "featured-builds", "featured-tools", "truth-files", "featured-deals", "traction", "work-with-me"]) {
-    assert.ok(html.includes('id="' + id + '"'), id);
+  assert.match(html, /CODE: FEDDY/);
+  assert.match(html, /Adam/);
+  assert.match(html, /Toast/);
+  assert.match(html, /ROBLOX-FIRST/);
+  for (const path of ["/game/", "/universe/", "/characters/", "/media/", "/updates/", "/library/", "/community/", "/lipbalm/", "/deals/", "/builds/", "/tools/", "/truth-files/"]) {
+    assert.ok(html.includes('href="' + path + '"'), path);
   }
+  assert.ok(!html.includes("MAKE IT<br><span>WORK BETTER.</span>"));
+  assert.ok(html.includes("G-0QTJTGFXY6"));
 });
 
 test("routes, FeddyCam release gate and page-specific navigation are present", async () => {
-  for (const path of ["index.html", "builds/index.html", "tools/index.html", "deals/index.html",
+  for (const path of ["index.html", "game/index.html", "universe/index.html", "characters/index.html", "media/index.html", "updates/index.html", "library/index.html", "community/index.html", "lipbalm/index.html", "builds/index.html", "tools/index.html", "deals/index.html",
     "truth-files/index.html", "traction.html", "work-with-me/index.html", "tools/feddycam/index.html",
     "tools/tiktok-background-editor/index.html"]) assert.ok(await exists(path), path);
   const feddy = await read("tools/feddycam/index.html");
@@ -91,9 +94,23 @@ test("routes, FeddyCam release gate and page-specific navigation are present", a
   assert.match(notFound, /name="robots" content="noindex"/);
 });
 
-test("shared creator navigation includes responsive and reduced-motion rules", async () => {
+test("shared game navigation is responsive and respects reduced motion", async () => {
   const css = await read("creator-platform.css");
-  assert.match(css, /@media\s*\(max-width:\s*760px\)/);
-  assert.match(css, /prefers-reduced-motion:\s*reduce/);
-  assert.equal((css.match(/{/g) ?? []).length, (css.match(/}/g) ?? []).length);
+  const gameCss = await read("game-site.css");
+  assert.match(css, /@media\\s*\\(max-width:\\s*760px\\)/);
+  assert.match(css, /prefers-reduced-motion:\\s*reduce/);
+  assert.match(gameCss, /@media\\(max-width:900px\\)/);
+  assert.match(gameCss, /@media\\(max-width:600px\\)/);
+  assert.match(gameCss, /prefers-reduced-motion:\\s*reduce/);
+  assert.equal((gameCss.match(/{/g) ?? []).length, (gameCss.match(/}/g) ?? []).length);
+});
+
+test("Secret Library pins research leads without inventing corroboration", async () => {
+  const html = await read("library/index.html");
+  const index = JSON.parse(await read("data/library-index.json"));
+  assert.match(html, /Donald Marshall — Volume 2 FAQ/);
+  assert.match(html, /Army of Light — source recovery/);
+  assert.match(html, /not independent corroboration/);
+  assert.equal(index.pinned.find((x) => x.id === "donald-marshall-volume-2-faq").url, null);
+  assert.equal(index.pinned.find((x) => x.id === "army-of-light-research-lead").status, "provenance-needed");
 });
