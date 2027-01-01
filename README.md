@@ -1,4 +1,18 @@
-# CODE FEDDY v7 refreshable Lovable stats
+# CODE FEDDY
+
+> **Current product direction:** CODE: FEDDY is the flagship game and entertainment property. The root domain is a game-first promotional experience; the wider creator-tech and commerce properties remain accessible through the More navigation.
+
+## Current architecture
+- Homepage: `/` — CODE: FEDDY game promotion.
+- Primary navigation: Game / Universe / Characters / Media / Updates / Secret Library / Community.
+- More: Lip Balm / Deals / Builds / Tools / Truth Files / Traction / Work With Me.
+- Roblox-first game promotion, with additional platform options planned.
+- Secret Library: source-indexed research with evidence classes and provenance.
+- Original Lip Balm commerce and 43-card Deals board preserved.
+
+See [Game-first site strategy](docs/GAME-FIRST-SITE-REDESIGN.md) for the route map, creative direction, source discipline and preserved infrastructure.
+
+v7 refreshable Lovable stats
 
 ## CodeFEDDY TikTok Background Editor
 
