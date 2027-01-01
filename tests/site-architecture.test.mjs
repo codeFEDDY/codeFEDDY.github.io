@@ -108,8 +108,8 @@ test("Secret Library pins research leads without inventing corroboration", async
   const html = await read("library/index.html");
   const index = JSON.parse(await read("data/library-index.json"));
   assert.match(html, /Donald Marshall — Volume 2 FAQ/);
-  assert.match(html, /Army of Light — source recovery/);
+  assert.match(html, /Army of Light — where the phrase appears/);
   assert.match(html, /not independent corroboration/);
-  assert.equal(index.pinned.find((x) => x.id === "donald-marshall-volume-2-faq").url, null);
-  assert.equal(index.pinned.find((x) => x.id === "army-of-light-research-lead").status, "provenance-needed");
+  assert.ok(index.pinned.find((x) => x.id === "donald-marshall-disclosure-documents").url.startsWith("https://"));
+  assert.equal(index.pinned.find((x) => x.id === "army-of-light-passage").status, "passage-located-claim-unverified");
 });
