@@ -29,8 +29,8 @@ The game is Roblox-first and expandable. Its visual system combines original lat
 The Secret Library distinguishes established records, historical sources, models, testimony and speculation. A claimant-authored document is evidence that a claim was made, not proof of the claim. Reposts are not independent corroboration.
 
 Pinned starting records:
-- Donald Marshall — Volume 2 FAQ: claimant-authored source identified in the private FR33 dossier; exact public URL/provenance still needs recovery.
-- Army of Light: pinned as a research lead only; the exact primary document and verified relationship are not present in the currently indexed archive.
+- Donald Marshall — related 2015 Summary Disclosure and 2024 Vril / Full Disclosure Part 2 claimant-authored PDFs are now linked. The exact Volume 2 FAQ named in the FR33 dossier still needs recovery.
+- Army of Light — the phrase is located in the 2024 claimant-authored document at its page 73. The source establishes the author's use of the phrase, not an independently verified organization, prophecy or related allegation.
 - FR33 / The Ant Farm Question: private research synthesis dated 30 December 2026.
 - Reincarnation Trap Theory Library: private interpretive map updated 5 October 2026.
 
