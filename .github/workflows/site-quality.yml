@@ -2,26 +2,9 @@ name: CODE FEDDY Site Quality
 
 on:
   pull_request:
-    paths:
-      - "**.html"
-      - "**.css"
-      - "**.js"
-      - "data/**/*.json"
-      - "tests/**"
-      - "assets/*.svg"
-      - "package.json"
-      - ".github/workflows/site-quality.yml"
+    branches: [main]
   push:
     branches: [main]
-    paths:
-      - "**.html"
-      - "**.css"
-      - "**.js"
-      - "data/**/*.json"
-      - "tests/**"
-      - "assets/*.svg"
-      - "package.json"
-      - ".github/workflows/site-quality.yml"
 
 permissions:
   contents: read
