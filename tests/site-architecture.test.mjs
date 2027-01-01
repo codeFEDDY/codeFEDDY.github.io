@@ -49,6 +49,9 @@ test("all public pages use the seven-item game-first primary navigation", async 
   assert.deepEqual(data.items.map((item) => item.label.toUpperCase()), expectedNav);
   assert.deepEqual(data.items.map((item) => item.path), expectedRoutes);
   assert.equal(data.more.find((item) => item.path === "/lipbalm/").status, "implemented");
+  const sitemap = await read("sitemap.xml");
+  for (const path of [...expectedRoutes, "/game/", "/lipbalm/", "/deals/", "/builds/", "/tools/", "/truth-files/"]) assert.ok(sitemap.includes("https://codefeddy.com" + path), path);
+  assert.match(await read("robots.txt"), /Sitemap: https:\/\/codefeddy.com\/sitemap.xml/);
 });
 
 test("the original deal board is preserved at the card data level", async () => {
@@ -71,6 +74,7 @@ test("homepage leads with CODE FEDDY game and keeps existing verticals accessibl
   assert.match(html, /Adam/);
   assert.match(html, /Toast/);
   assert.match(html, /ROBLOX-FIRST/);
+  assert.ok((await read("game/index.html")).includes("Lay’s potato-chip stash"));
   for (const path of ["/game/", "/universe/", "/characters/", "/media/", "/updates/", "/library/", "/community/",
     "/lipbalm/", "/deals/", "/builds/", "/tools/", "/truth-files/"]) assert.ok(html.includes('href="' + path + '"'), path);
   assert.ok(!html.includes("MAKE IT<br><span>WORK BETTER.</span>"));
